@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: Strategy Rollout
 
-**Accountable Fellow:** @Daniel Rosen  
+**Accountable Voting Member:** @Daniel Rosen  
 **Approver:** @Jens E. Pedersen  
 **Status:** IN PROGRESS  
 **Due Date:** 2025-06-30  

@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: Research Sustainable Funding Models for ONM
 
-**Accountable Fellow:** @DRosen766
+**Accountable Voting Member:** @DRosen766
 
 **Approver:** @<approver>
 **Status:** TODO
@@ -48,9 +48,9 @@ _Hypothesis:_ We believe that identifying and implementing suitable funding mode
 | Milestone                         | Owner        | Deadline     | Status |
 |-----------------------------------|-------------|--------------|--------|
 | Research fiscal hosts             | @DRosen766  | YYYY-MM-DD   | ⏳     |
-| Draft operational budget          | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Sponsorship prospectus completed  | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Community report published        | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
+| Draft operational budget          | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Sponsorship prospectus completed  | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Community report published        | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
 
 ---
 

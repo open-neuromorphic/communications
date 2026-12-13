@@ -1,6 +1,6 @@
 # Initiative Plan: Social Media Engagement & Outreach
 
-**Accountable Fellow:** @SocialMediaCoordinator (Volunteer Role)
+**Accountable Voting Member:** @SocialMediaCoordinator (Volunteer Role)
 **Approver:** @DRosen766, @Jegp, @neural-loop
 **Status:** IN PROGRESS
 

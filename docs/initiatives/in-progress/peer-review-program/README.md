@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: ONM Community Peer Review Program
 
-**Accountable Fellow:** @DRosen766
+**Accountable Voting Member:** @DRosen766
 
 **Approver:** @\<approver>  
 **Status:** IN PROGRESS
@@ -48,10 +48,10 @@ _Hypothesis:_ We believe that a structured peer review process will increase the
 | Milestone                     | Owner           | Deadline     | Status |
 |-------------------------------|-----------------|--------------|--------|
 | Draft program framework       | @DRosen766      | YYYY-MM-DD   | ⏳     |
-| Recruit volunteer reviewers   | @\<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Launch first call for submissions | @\<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| First review completed        | @\<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Blog post published           | @\<accountable fellow> | YYYY-MM-DD   | ⏳     |
+| Recruit volunteer reviewers   | @\<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Launch first call for submissions | @\<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| First review completed        | @\<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Blog post published           | @\<accountable voting member> | YYYY-MM-DD   | ⏳     |
 
 ---
 

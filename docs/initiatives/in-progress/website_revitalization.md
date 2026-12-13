@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: Website Revitalization and Open Contributor Journey Implementation
 
-**Accountable Fellow:** @Justin Riddiough
+**Accountable Voting Member:** @Justin Riddiough
 
 **Approver:** @Jens E. Pedersen (Chair), @Justin Riddiough (Vice-Chair), @Danny Rosen  
 **Status:** IN PROGRESS

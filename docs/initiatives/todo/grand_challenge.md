@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: ONM Grand Challenge
 
-**Accountable Fellow:** @DRosen766
+**Accountable Voting Member:** @DRosen766
 
 **Approver:** @<approver>  
 **Status:** TODO
@@ -48,9 +48,9 @@ _Hypothesis:_ We believe that launching a well-structured Grand Challenge will i
 | Milestone                   | Owner        | Deadline     | Status |
 |-----------------------------|-------------|--------------|--------|
 | Challenge theme draft       | @DRosen766  | YYYY-MM-DD   | ⏳     |
-| Committee recruited         | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Official announcement       | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Challenge launch            | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
+| Committee recruited         | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Official announcement       | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Challenge launch            | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
 
 ---
 

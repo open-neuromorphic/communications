@@ -60,7 +60,7 @@ Phase 4: Admin Tools + Dashboard Integration (October 2025)
 	•	Weekly and monthly reporting templates
 
 Phase 5: User Testing & Feedback (October–November 2025)
-	•	Pilot with executive team and active fellows
+	•	Pilot with executive team and active voting members
 	•	Survey feedback and improve conversational performance
 	•	Public rollout and documentation polish
 
@@ -75,7 +75,7 @@ Phase 5: User Testing & Feedback (October–November 2025)
 
 ⸻
 
-👥 Accountable Fellow
+👥 Accountable Voting Member
 
 @Daniel Rosen
 
