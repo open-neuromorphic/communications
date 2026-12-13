@@ -64,4 +64,4 @@ Thank you again for your valuable contribution to the Open Neuromorphic communit
 
 Best regards,
 
-The Open Neuromorphic Executive Committee
+The Open Neuromorphic Core Leadership Team

@@ -12,9 +12,9 @@ labels: ''
 ### Phase 1: Pre-Event Planning & Onboarding
 
 - [ ] **Initial Contact & Scheduling:**
-    - [ ] Work with the speaker and the Executive Committee to schedule a date and time that maximizes audience reach across different time zones. (We recommend use of a tool such as Timeful for coordinating time availability.)
+    - [ ] Work with the speaker and the Core Leadership Team to schedule a date and time that maximizes audience reach across different time zones. (We recommend use of a tool such as Timeful for coordinating time availability.)
 - [ ] **Confirm Sponsorship Status:**
-    - [ ] Check with the Executive Committee if the event has a specific sponsor. This is required before sending the Participant Agreement.
+    - [ ] Check with the Core Leadership Team if the event has a specific sponsor. This is required before sending the Participant Agreement.
 - [ ] **Formalize Participation:**
     - [ ] Send the speaker the Event Participant Agreement form. This is a crucial step for clarifying content licensing and sponsorship opt-in.
     - [ ] Confirm receipt and answer any questions they may have about the policy.

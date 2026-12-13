@@ -72,7 +72,7 @@ This is your core to-do list, broken down by type and frequency.
     *   **Workflow:**
         1.  **Define the Taxonomy:** Brainstorm and define a clear set of terms for key "fields of study" (e.g., *Computational Neuroscience*, *Robotics*, *Signal Processing*) and "industry verticals" (e.g., *Medical Devices*, *Aerospace*, *Automotive*).
         2.  **Map the Ecosystem:** Create a master list or spreadsheet. For each hardware and software project on our site, you will map it to the relevant taxonomy terms you've defined. This creates the structured data we need.
-        3.  **Collaborate on "Beachhead" Pages:** Work with the Executive Committee to use this new data to launch the first of these new landing pages (e.g., a `/neuromorphic-in-robotics/` page). This page would dynamically feature all the hardware, software, and content you've tagged with "Robotics," instantly creating a valuable resource for a new audience.
+        3.  **Collaborate on "Beachhead" Pages:** Work with the Core Leadership Team to use this new data to launch the first of these new landing pages (e.g., a `/neuromorphic-in-robotics/` page). This page would dynamically feature all the hardware, software, and content you've tagged with "Robotics," instantly creating a valuable resource for a new audience.
 
 ---
 
@@ -87,7 +87,7 @@ We want to make contributing as easy as possible. Choose the workflow that best 
 
 *   **Option 2: The Content Expert (GitHub Issue)**
     *   If you prefer to focus on the content and research, this is the perfect option.
-    *   **Process:** Create a new, detailed GitHub issue using one of our templates. Provide all the necessary information: project name, links, specifications, overview text, and any images. Tag an Executive Committee member (e.g., `@neural-loop`), and we will handle the web implementation for you.
+    *   **Process:** Create a new, detailed GitHub issue using one of our templates. Provide all the necessary information: project name, links, specifications, overview text, and any images. Tag a Core Leadership Team member (e.g., `@neural-loop`), and we will handle the web implementation for you.
     *   This ensures your domain expertise is captured without requiring you to be a web developer.
 
 #### **Tools & Resources**
@@ -115,6 +115,6 @@ We want to make contributing as easy as possible. Choose the workflow that best 
 
 *   **Week 4: Plan Ahead.**
     *   Review the issue queue again and outline a plan for the next 2-3 entries you'd like to work on.
-    *   Share your initial taxonomy ideas with the Executive Committee for feedback.
+    *   Share your initial taxonomy ideas with the Core Leadership Team for feedback.
 
 Welcome again! We're here to support you. Your work is fundamental to our mission, and we're excited to see how you help shape these essential community resources.

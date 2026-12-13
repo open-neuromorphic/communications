@@ -8,7 +8,7 @@ This site documents our core initiatives, tracks contributions from active votin
 
 ## 🧭 How to Get Involved
 
-Interested in contributing or becoming a Fellow?  
+Interested in contributing or becoming a Voting Member?  
 Start by joining our discussions, contributing to an initiative, or proposing your own.
 
 👉 [GitHub Repository](https://github.com/open-neuromorphic)  

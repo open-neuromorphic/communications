@@ -31,8 +31,8 @@ This is your step-by-step guide for managing an event from conception to archive
 #### **Phase 1: Pre-Event Planning & Onboarding (4-6 Weeks Out)**
 
 *   [ ] **Initial Contact & Scheduling:**
-    *   Work with the speaker and the Executive Committee to schedule a date and time that maximizes audience reach across different time zones.
-    *   We recommend use of a tool such as [Timeful](https://timeful.app/) for coordinating time availability
+    *   Work with the speaker and the Core Leadership Team to schedule a date and time that maximizes audience reach across different time zones.
+    *   We recommend use of a tool for coordinating time availability
 * [ ] **Formalize Participation:**
     *   Send the speaker the **[Event Participant Agreement](https://github.com/open-neuromorphic/communications/blob/main/docs/policies/event_participant_agreement.md)** form. This is a crucial step for clarifying content licensing and sponsorship opt-in.
     *   Confirm receipt and answer any questions they may have about the policy.
@@ -93,7 +93,6 @@ This is your step-by-step guide for managing an event from conception to archive
 *   **StreamYard:** Our primary platform for live streaming and recording events.
 *   **Google Calendar:** For our shared, public-facing events calendar.
 *   **Discord:** For all internal communication and community announcements.
-*   **Timeful App:** https://timeful.app/ For coordinating time availability
 *   **GitHub:** For creating and updating event pages on the website.
 *   **YouTube:** For hosting all event recordings.
 
