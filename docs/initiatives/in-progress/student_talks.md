@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: [Student Talks]
 
-**Accountable Fellow:** #student-talks (channel on ONM's Discord, post your
+**Accountable Voting Member:** #student-talks (channel on ONM's Discord, post your
 queries there)
 
 **Approver:** @Jens Egholm Pedersen

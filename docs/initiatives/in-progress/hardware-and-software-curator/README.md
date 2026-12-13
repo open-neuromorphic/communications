@@ -1,6 +1,6 @@
 # Initiative Plan: Hardware & Software Guide Curation
 
-**Accountable Fellow:** Hardware & Software Guide Curator (Volunteer Role)
+**Accountable Voting Member:** Hardware & Software Guide Curator (Volunteer Role)
 **Approver:** @DRosen766, @Jegp, @neural-loop
 **Status:** IN PROGRESS
 

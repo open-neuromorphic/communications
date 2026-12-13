@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: Internal Tools Improvement
 
-**Accountable Fellow:** @Daniel Rosen  
+**Accountable Voting Member:** @Daniel Rosen  
 **Approver:** @Jens E. Pedersen  
 **Status:** NOT STARTED  
 **Due Date:** 2025-07-15  

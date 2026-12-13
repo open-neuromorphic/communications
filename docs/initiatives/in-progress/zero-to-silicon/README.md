@@ -1,6 +1,6 @@
 # ⚡ Initiative: Zero to Silicon (Z2S)
 
-**Accountable Fellows:** @beffiong1, @aMarcireau, @eljoserass, @neural-loop
+**Accountable Voting Members:** @beffiong1, @aMarcireau, @eljoserass, @neural-loop
 **Status:** IN PROGRESS
 **GitHub Tracker:** [Issue #146](https://github.com/open-neuromorphic/communications/issues/146)
 

@@ -1,6 +1,6 @@
 # Zero to Silicon
 ## Facilitator Guide, Grading Rubrics & Solution Keys
-**Executive Committee & Facilitator Edition | Open Neuromorphic | Summer 2026**
+**Core Leadership Team & Facilitator Edition | Open Neuromorphic | Summer 2026**
 
 ---
 

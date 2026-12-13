@@ -1,6 +1,6 @@
 # Initiative Plan: Event Coordination & Production
 
-**Accountable Fellow:** @EventCoordinator (Volunteer Role)
+**Accountable Voting Member:** @EventCoordinator (Volunteer Role)
 **Approver:** @DRosen766, @Jegp, @neural-loop
 **Status:** IN PROGRESS
 

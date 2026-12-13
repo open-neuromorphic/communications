@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: Establish ONM GitHub Organization
 
-**Accountable Fellow:** @DRosen766
+**Accountable Voting Member:** @DRosen766
 
 **Approver:** @<approver>  
 **Status:** TODO
@@ -48,8 +48,8 @@ _Hypothesis:_ We believe centralizing resources in a dedicated GitHub organizati
 | Milestone                | Owner        | Deadline     | Status |
 |--------------------------|-------------|--------------|--------|
 | Org created              | @DRosen766  | YYYY-MM-DD   | ⏳     |
-| Core repos migrated      | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
-| Policies documented      | @<accountable fellow> | YYYY-MM-DD   | ⏳     |
+| Core repos migrated      | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
+| Policies documented      | @<accountable voting member> | YYYY-MM-DD   | ⏳     |
 
 ---
 

@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: Systematic Task Completion Methods
 
-**Accountable Fellow:** @Daniel Rosen  
+**Accountable Voting Member:** @Daniel Rosen  
 **Approver:** @Jens E. Pedersen  
 **Status:** NOT STARTED  
 **Due Date:** 2025-08-01  
