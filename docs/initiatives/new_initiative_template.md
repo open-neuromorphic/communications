@@ -1,6 +1,6 @@
 # 😎 Initiative Plan: [Initiative Title]
 
-**Accountable Fellow:** @\<accountablefellow>
+**Accountable Voting Member:** @\<accountablevotingmember>
 
 **Approver:** @\<approver>  
 **Status:** \<TODO, IN PROGRESS, COMPLETE> 
