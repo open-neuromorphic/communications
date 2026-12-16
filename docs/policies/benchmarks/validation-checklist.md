@@ -2,6 +2,8 @@
 
 **Version 0.1, draft for review.** It came from open-neuromorphic/communications#153. It was written by one lab and is centred on wall-plug measurement of edge-inference hardware. It needs review from other measurement groups before anything is adopted.
 
+**Purpose and governance.** Why these criteria exist, when they apply and who maintains them are set out in [README.md](README.md) in this folder. Discussion of the nuance belongs there; this checklist stays short and easy to follow.
+
 **How to use it.** Each item is phrased as something a reader can check from what a study publishes. A listing shows which items a study meets. There is no single score and no "validated" label.
 
 ### A. Disclosure
@@ -79,6 +81,7 @@ Wanted from neuromorphic hardware groups. A first suggestion: report energy and 
 - **Evidence tiers** (from the #153 discussion): disclosed → artefacts open → independently reproduced (G4). A listing can show the highest tier a study reaches, next to the items it meets.
 
 ## Changelog
-- **0.1 (draft).** v0 from the #153 comment of 2026-12-05. Two changes since then:
+- **0.1 (draft).** v0 from the #153 comment of 2026-12-05. Changes since then:
   - The 2026-12-05 follow-up's additions were renumbered so the IDs no longer collide: the independent check is now G4, and form factor, thermals and sustained vs burst are now H1–H3.
   - Placeholder sections S and N were added for the review round.
+  - Moved from `docs/initiatives/in-progress/` to `docs/policies/benchmarks/`, with a purpose and governance document ([README.md](README.md)) above it, as suggested in #153 on 2026-12-13.
