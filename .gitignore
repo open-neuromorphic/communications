@@ -5,3 +5,9 @@ test*
 .idea
 context.txt
 /os
+
+# AI context bundler artifacts
+__pycache__/
+tmp/
+repository_report.md
+onm_communications_*_bundle.*
