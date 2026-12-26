@@ -73,5 +73,5 @@ _Please confirm the following before submitting:_
 - [ ] The content is my own original work or is properly attributed.
 - [ ] The post aligns with ONM's [Code of Conduct](https://github.com/open-neuromorphic/communications/blob/main/CODE_OF_CONDUCT.md).
 - [ ] I have proofread my draft for clarity and major typos.
-- [ ] I understand this content will be published under the site's [CC-BY-SA 4.0 license](https://github.com/open-neuromorphic/communications/blob/main/docs/policies/content_and_contribution.md).
+- [ ] I understand this content will be published under the site's [CC-BY-SA 4.0 license](https://github.com/open-neuromorphic/communications/blob/main/policies/content_and_contribution.md).
 - [ ] This draft is ready for community review.

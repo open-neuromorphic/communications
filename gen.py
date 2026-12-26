@@ -67,13 +67,12 @@ INCLUDE_EXTENSIONS = {
 }
 
 GOVERNANCE_PATHS = (
-    "docs/ONM-Organisational-Charter.md",
+    "ONM-Organisational-Charter.md",
     "CODE_OF_CONDUCT.md",
     "README.md",
-    "docs/README.md",
-    "docs/policies/",
-    "docs/hosted_projects/",
-    "docs/sponsorships/",
+    "policies/",
+    "hosted_projects/",
+    "sponsorships/",
 )
 
 
@@ -162,7 +161,7 @@ def _match_scope(rel_path: str, scope: str) -> bool:
     if scope == "governance":
         return rel_path in GOVERNANCE_PATHS or rel_path.startswith(GOVERNANCE_PATHS)
     if scope == "initiatives":
-        return rel_path.startswith("docs/initiatives/") or rel_path == "docs/README.md"
+        return rel_path.startswith("initiatives/")
     if scope == "github":
         return rel_path.startswith(".github/") or rel_path == "README.md"
     return True
@@ -187,8 +186,8 @@ def collect_diagnostics() -> dict:
     except Exception:
         pass
 
-    policies = sorted(p.name for p in (SCRIPT_DIR / "docs" / "policies").glob("*.md")) if (SCRIPT_DIR / "docs" / "policies").is_dir() else []
-    sponsorships = sorted(p.name for p in (SCRIPT_DIR / "docs" / "sponsorships").glob("*.md")) if (SCRIPT_DIR / "docs" / "sponsorships").is_dir() else []
+    policies = sorted(p.name for p in (SCRIPT_DIR / "policies").glob("*.md")) if (SCRIPT_DIR / "policies").is_dir() else []
+    sponsorships = sorted(p.name for p in (SCRIPT_DIR / "sponsorships").glob("*.md")) if (SCRIPT_DIR / "sponsorships").is_dir() else []
     diag["policies"] = policies
     diag["sponsorships"] = sponsorships
 
@@ -216,8 +215,8 @@ def build_diagnostics_section(diag: dict) -> str:
         "## GOVERNANCE & GITHUB DIAGNOSTICS",
         "",
         f"- **Git:** `{diag.get('branch')}@{diag.get('commit')}` ({diag.get('dirty_count', 0)} dirty)",
-        f"- **Policies (`docs/policies/`):** {', '.join(diag.get('policies') or []) or '(none)'}",
-        f"- **Sponsorships/MOUs (`docs/sponsorships/`):** {', '.join(diag.get('sponsorships') or []) or '(none)'}",
+        f"- **Policies (`policies/`):** {', '.join(diag.get('policies') or []) or '(none)'}",
+        f"- **Sponsorships/MOUs (`sponsorships/`):** {', '.join(diag.get('sponsorships') or []) or '(none)'}",
     ]
     open_prs = diag.get("open_prs")
     if open_prs is not None:
@@ -384,7 +383,7 @@ def main() -> None:
     if effective_mode == "spec":
         ai_directive = f"""# SYSTEM PROMPT & CONTEXT (AGENT HANDOFF / SPEC MODE)
 
-REPO: `open-neuromorphic/communications` - governance (`docs/ONM-Organisational-Charter.md`), policies (`docs/policies/`), initiatives (`docs/initiatives/`), hosted projects/sponsorships, and `.github/` templates & workflows.
+REPO: `open-neuromorphic/communications` - governance (`ONM-Organisational-Charter.md`), policies (`policies/`), initiatives (`initiatives/`), hosted projects/sponsorships, and `.github/` templates & workflows.
 {terminology_note}
 
 RULES (AGENT HANDOFF / SPEC MODE):
@@ -397,7 +396,7 @@ RULES (AGENT HANDOFF / SPEC MODE):
     else:
         ai_directive = f"""# SYSTEM PROMPT & CONTEXT
 
-REPO: `open-neuromorphic/communications` - governance (`docs/ONM-Organisational-Charter.md`), policies (`docs/policies/`), initiatives (`docs/initiatives/`), hosted projects/sponsorships, and `.github/` templates & workflows.
+REPO: `open-neuromorphic/communications` - governance (`ONM-Organisational-Charter.md`), policies (`policies/`), initiatives (`initiatives/`), hosted projects/sponsorships, and `.github/` templates & workflows.
 {terminology_note}
 
 RULES:

@@ -22,7 +22,7 @@ Submissions may take the form of:
 - **IEEE-formatted papers** (PDF)  
 - **Technical whitepapers** or overview documents (PDF or web-hosted)  
 
-Your project must satisfy Open Neuromorphics [Definition of Open](../policies/open-definition.md)
+Your project must satisfy Open Neuromorphics [Definition of Open](../../../policies/open-definition.md)
 
 We especially encourage well-documented Jupyter notebooks that walk through core functionality, demonstrate reproducibility, or explain concepts interactively.  Also, please try to submit source files of figures if possible.
 
@@ -87,7 +87,7 @@ You will be required to provide the following information:
 
 Your submission will be reviewed by a panel of 3–5 ONM volunteer reviewers. You'll receive confirmation and an estimated timeline for decisions.
 
-**Note:** Submissions that do not meet the basic requirements (e.g., scope, clarity, or compliance with the [Definition of Open](../policies/open-definition.md)) may be desk rejected without further review.
+**Note:** Submissions that do not meet the basic requirements (e.g., scope, clarity, or compliance with the [Definition of Open](../../../policies/open-definition.md)) may be desk rejected without further review.
 
 ---
 
