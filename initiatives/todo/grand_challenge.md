@@ -65,4 +65,4 @@ _Hypothesis:_ We believe that launching a well-structured Grand Challenge will i
 ## 🔗 Reference Materials
 
 - [GitHub Issue](https://github.com/open-neuromorphic/communications/issues/63)
-- [Docs or Files](https://github.com/open-neuromorphic/communications/tree/main/docs/initiatives)
+- [Docs or Files](https://github.com/open-neuromorphic/communications/tree/main/initiatives)

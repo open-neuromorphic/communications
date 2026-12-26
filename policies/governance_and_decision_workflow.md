@@ -8,9 +8,9 @@ This policy defines the official workflow for proposing, debating, and ratifying
 ## 2. System of Record Structure
 To maintain an organized and accessible history of operations, documentation must be filed in the appropriate directories within the `communications` repository:
 
-*   **Organizational Charter:** The root-level `docs/ONM-Organisational-Charter.md` is the supreme governing document.
-*   **Official Policies:** Operational rules, standards, and community guidelines are stored in `docs/policies/` (e.g., Sponsorship Policy, Code of Conduct, this document).
-*   **Roles & Responsibilities:** Volunteer and Executive portfolios are documented in the `docs/initiatives/in-progress/` directory. Each initiative or operational portfolio must include a `README.md` defining the objectives and accountable parties, alongside any relevant operational playbooks.
+*   **Organizational Charter:** The root-level `ONM-Organisational-Charter.md` is the supreme governing document.
+*   **Official Policies:** Operational rules, standards, and community guidelines are stored in `policies/` (e.g., Sponsorship Policy, Code of Conduct, this document).
+*   **Roles & Responsibilities:** Volunteer and Executive portfolios are documented in the `initiatives/in-progress/` directory. Each initiative or operational portfolio must include a `README.md` defining the objectives and accountable parties, alongside any relevant operational playbooks.
 *   **Operational Task Tracking:** The repository's **Issue Queue** is utilized for tracking day-to-day operations, task delegation, and public discussion of pending actions.
 
 ## 3. Decision Making & Voting via Pull Requests
@@ -46,7 +46,7 @@ Different types of updates require different levels of consensus, reflecting the
 ### 3.3. Member-Initiated Charter Amendments
 In accordance with the ONM Organisational Charter, any community member has the right to propose an amendment.
 
-*   **Submission Mechanism:** Members are encouraged to submit their proposed amendments by opening a Pull Request against the `docs/ONM-Organisational-Charter.md` file in the `communications` repository. (Alternatively, members may open a GitHub Issue outlining the exact text changes requested).
+*   **Submission Mechanism:** Members are encouraged to submit their proposed amendments by opening a Pull Request against the `ONM-Organisational-Charter.md` file in the `communications` repository. (Alternatively, members may open a GitHub Issue outlining the exact text changes requested).
 *   **Fulfilling the Notification Requirement:** The Charter states members must notify the Core Leadership Team at least one month prior to a General Meeting (GM). Submitting the PR/Issue and explicitly tagging the Core Leadership Team (or linking the PR in the `#fellows` or `#leadership` Discord channels) serves as official formal notification.
 *   **Core Leadership Team Processing:** The Core Leadership Team will review the member's PR collaboratively to ensure the text is clear, properly formatted, and free of merge conflicts. The Core Leadership Team will not unilaterally reject a valid member proposal; rather, they will prepare it to be put before the voting members (either at the next GM or via an online ballot), provided the one-month notification requirement has been met.
 

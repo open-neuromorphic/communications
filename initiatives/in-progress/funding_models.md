@@ -65,4 +65,4 @@ _Hypothesis:_ We believe that identifying and implementing suitable funding mode
 ## 🔗 Reference Materials
 
 - [GitHub Issue](https://github.com/open-neuromorphic/communications/issues/64)
-- [Docs or Files](https://github.com/open-neuromorphic/communications/tree/main/docs/initiatives)
+- [Docs or Files](https://github.com/open-neuromorphic/communications/tree/main/initiatives)
