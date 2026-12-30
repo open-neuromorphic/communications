@@ -36,6 +36,7 @@ EXCLUDE_FILES = {
     "context.txt",
     "create_report.py",
     "gen.py",
+    "gen_test.py",
     "updates.py",
     "repository_report.md",
 }
@@ -125,6 +126,24 @@ def make_fence(content: str) -> str:
     return "`" * max(3, max_len + 1)
 
 
+def get_unignored_files(root_dir: Path) -> set[str] | None:
+    """Tracked files plus untracked ones that .gitignore does not exclude; None if root_dir is not a git checkout."""
+    if not (root_dir / ".git").exists():
+        return None
+    try:
+        res = subprocess.run(
+            ["git", "ls-files", "-z", "--cached", "--others", "--exclude-standard"],
+            capture_output=True,
+            cwd=root_dir,
+        )
+        error = os.fsdecode(res.stderr).strip() if res.returncode != 0 else None
+    except OSError as e:
+        error = str(e)
+    if error is not None:
+        sys.exit(f"Error: cannot list the files ignored by git: {error}")
+    return {os.fsdecode(name) for name in res.stdout.split(b"\0") if name}
+
+
 def get_changed_files_since(git_ref: str) -> set[str]:
     changed: set[str] = set()
     try:
@@ -136,8 +155,9 @@ def get_changed_files_since(git_ref: str) -> set[str]:
         else:
             cmd = ["git", "diff", "--name-only", git_ref, "HEAD"]
         res = subprocess.run(cmd, capture_output=True, text=True, cwd=SCRIPT_DIR)
-        if res.returncode == 0:
-            changed.update(line.strip() for line in res.stdout.splitlines() if line.strip())
+        if res.returncode != 0:
+            sys.exit(f"Error: --since {git_ref}: {res.stderr.strip()}")
+        changed.update(line.strip() for line in res.stdout.splitlines() if line.strip())
         status_res = subprocess.run(
             ["git", "status", "--porcelain", "-uall"],
             capture_output=True,
@@ -279,6 +299,7 @@ def gather_repo_data(
 ) -> tuple[str, str, int, dict[str, dict[str, int]]]:
     changed_files = get_changed_files_since(since) if since else None
     excluded_files = EXCLUDE_FILES | {os.path.basename(output_filename)}
+    unignored_files = get_unignored_files(root_dir)
 
     map_paths: list[str] = []
     bundled_blocks: list[str] = []
@@ -298,6 +319,8 @@ def gather_repo_data(
 
             full_path = os.path.join(root, f)
             rel_path = os.path.relpath(full_path, root_dir).replace("\\", "/")
+            if unignored_files is not None and rel_path not in unignored_files:
+                continue
             map_paths.append(rel_path)
 
             if ext not in INCLUDE_EXTENSIONS:
